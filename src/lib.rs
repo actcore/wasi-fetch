@@ -1,5 +1,9 @@
 //! # wasi-fetch
 //!
+//! **DEPRECATED — use [`hclient`](https://crates.io/crates/hclient) instead.**
+//! wasi-fetch is no longer maintained; `hclient` provides the same ergonomic
+//! reqwest-style API over wasip3 HTTP and is actively developed.
+//!
 //! Ergonomic HTTP client for WebAssembly components.
 //! Wraps the low-level wasip3 HTTP types behind a reqwest-inspired API,
 //! using standard `http::Request`/`http::Response` types.
